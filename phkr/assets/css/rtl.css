@@ -1,0 +1,189 @@
+.main-banner-text {
+    text-align: right;
+}
+.ms-auto {
+    margin-right: auto !important;
+    margin-left: unset !important;
+}
+.me-3 {
+    margin-left: 1rem!important;
+    margin-right: unset !important;
+}
+.about-text {
+    text-align: right;
+}
+.about-img::before {
+    right: -5%;
+    left: auto;
+}
+.progress .progress-bar .progress-value {
+    left: 0;
+    right: auto;
+}
+.progress .progress-bar::before {
+    left: -5px;
+    right: auto;
+}
+.progress-title {
+    text-align: right;
+}
+.timeline {
+    text-align: right;
+    border-right: 4px solid #000000;
+    border-left: none;
+}
+.timeline .event::after {
+    right: -42.6px;
+    left: auto;
+}
+.resume-area .title {
+    text-align: right;
+}
+.resume-area .title::before {
+    right: 0;
+    left: auto;
+}
+.single-blog-post .thumb .date {
+    right: 5px;
+    left: auto;
+}
+.single-blog-post .thumb .tag {
+    right: 0;
+    left: auto;
+}
+.single-blog-post .content {
+    text-align: right;
+}
+form#contactForm {
+    text-align: right;
+}
+.contact-area .title {
+    text-align: right;
+}
+.lets-connect {
+    text-align: right;
+}
+.lets-connect ul li a i {
+    margin-left: 8px;
+    margin-right: 0;
+}
+.text-danger {
+    text-align: right !important;
+}
+.go-top {
+    left: 30px;
+    right: auto;
+}
+.servicesBox .content {
+    text-align: right;
+    padding-right: 80px;
+    padding-left: 0;
+}.servicesBox i {
+    right: 30px;
+    left: auto;
+}
+.servicesBox span {
+    right: 30px;
+    left: auto;
+}
+.single-testimonial {
+    text-align: right;
+}
+.navbar-light .navbar-nav .nav-item:last-child {
+    padding-left: 0;
+    margin-right: 15px;
+}
+.blog-details .date {
+    right: 0;
+    left: auto;
+}
+.blog-details {
+    text-align: right;
+}
+.blog-details .blog-details-heading ul li {
+    margin-left: 15px;
+    margin-right: 0;
+}
+.blog-details .blog-details-content .blog-details-meta ul li.title {
+    margin-left: 5px;
+    margin-right: 0;
+}
+.blog-details .blog-details-content .blog-details-comments .single-comments .content {
+    padding-right: 105px;
+    padding-left: 0;
+    text-align: right;
+}
+.blog-details .blog-details-content .blog-details-comments .single-comments .thumb {
+    right: 0;
+    left: auto;
+}
+.blog-details .blog-details-content .blog-details-comments .single-comments.left-mr {
+    margin-right: 105px;
+    margin-left: 0;
+}
+.modal .modal-dialog .modal-content .modal-body .portfolio-details-content {
+    text-align: right;
+}
+.about-img:hover::before {
+    right: 10px;
+    left: auto;
+}
+.about-img::after {
+    left: 14px;
+    right: 14px;
+}
+.about-area.bg {
+    overflow: hidden;
+}
+
+/* RTL responsive css*/
+@media only screen and (max-width: 767px) {
+    .timeline .event::after {
+        right: -27px;
+        left: auto;
+    }
+    .timeline {
+        border-left: none !important;
+    }
+    .single-portfolio img {
+        width: 100%;
+    }
+    .single-blog-post .thumb img {
+        width: 100%;
+    }
+    .servicesBox i {
+        right: 20px !important;
+        left: auto !important;
+    }
+    .servicesBox {
+        padding-left: 15px;
+        padding-right: 0;
+    }
+    .servicesBox .content {
+        padding-right: 50px !important;
+        padding-left: 0 !important;
+    }
+    .servicesBox span {
+        right: 10px !important;
+        left: auto !important;
+    }
+    .blog-details .blog-details-content .blog-details-comments .single-comments.left-mr {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+    .navbar-area.is-sticky .navbar-light .navbar-nav .nav-link::before {
+        width: 100%;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px) { 
+
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+
+}
+
+@media only screen and (min-width: 1400px) {
+  
+}
